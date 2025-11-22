@@ -29,7 +29,7 @@ const experienceData: Experience[] = [
     period: "June 2025 - July 2025",
     description:
       "Converted Figma UI/UX mockups into a pixel-perfect, responsive React application. Implemented lazy loading, image compression, and icon optimization to boost performance by 40%",
-    technologies: ["React", "TypeScript", "Tailwind CSS", "Framer Motion", ""],
+    technologies: ["React", "TypeScript", "Tailwind CSS", "Framer Motion"],
     type: "internship",
     logo: "/deckovizlogo.png",
     link: "https://deckoviz.com",
